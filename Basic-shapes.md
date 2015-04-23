@@ -1,4 +1,4 @@
-Each shape is usually created by creating a new `THREE.Mesh` object by passing the required geometry and [[material|materials.md]].
+Each shape is usually created by creating a new `THREE.Mesh` object by passing the required geometry and [[material|materials]].
 ```
 var shape = new THREE.Mesh(geometry, material);
 ```
