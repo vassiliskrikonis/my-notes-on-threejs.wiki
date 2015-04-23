@@ -10,3 +10,8 @@ renderer.setSize(width, height);
 
 For a full screen scene you need to `setSize(window.innerWidth, window.innerHeight)`
 
+If you want to add shadows to your scene you should enable shadows in the renderer
+
+```
+renderer.shadowMapEnabled = true;
+```
