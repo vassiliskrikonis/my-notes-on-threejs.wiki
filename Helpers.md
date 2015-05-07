@@ -14,3 +14,17 @@ Axis | Color
 x    | red
 y    | green
 z    | blue
+
+## Camera Helper
+
+You can easily control the camera with the `OrbitControls.js` helper. Simply include the beforementioned script file and instantiate the helper.
+```
+var cameraControls = new THREE.OrbitControls(camera);
+```
+
+Then the only thing to do is to add to your `render` function after the `requestAnimationFrame` this line of code
+```
+cameraControls.update();
+```
+
+That's it! Mouse event catching, calculations etc are all handled by the helper. Easy peasy.
